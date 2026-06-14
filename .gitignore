@@ -1,0 +1,17 @@
+# Videos (too large)
+*.mp4
+*.avi
+*.mov
+
+# Models
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp files
+*.tmp
+
+# VS Code
+.vscode/
