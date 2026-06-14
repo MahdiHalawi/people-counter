@@ -7,7 +7,7 @@ individuals in video footage using computer vision.
 
 This project evolved through 3 iterations, each solving
 problems discovered in the previous version. This progression
-shows real engineering thinking — not just copying code.
+shows real engineering thinking.
 
 ---
 
